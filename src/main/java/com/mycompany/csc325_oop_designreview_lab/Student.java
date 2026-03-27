@@ -8,12 +8,43 @@ package com.mycompany.csc325_oop_designreview_lab;
  *
  * @author MoaathAlrajab
  */
-public class Student {
-	// ToDo 1: Make this class a child of Human
+public class Student extends Human {
 
-	// ToDo 2: Fix the resulting errors
+    private double GPA;
+    private String address;
 
-	// ToDo 3: Add a field for GPA and create a setter and a getter
-	
-	// ToDo 4: Add comments to your code
+    //constructor setting name and age
+    public Student(String name, int age) {
+        super(name, (short) age);
+    }
+
+    //gpa getter method
+    public double getGPA() {
+        return GPA;
+    }
+
+    //gpa setter method
+    public void setGPA(double GPA) {
+        this.GPA = GPA;
+    }
+
+    @Override
+    public String getAddress() {
+        return "";
+    }
+
+    @Override
+    public void setAddress(String address) {
+
+    }
+
+    //toString method describing student
+    @Override
+    public String toString() {
+        return "Student{" +
+                "Name: " + getName() + ", " +
+                "Age: " + getAge() + ", " +
+                "GPA: " + getGPA() +
+                '}';
+    }
 }
